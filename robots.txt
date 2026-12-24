@@ -1,5 +1,13 @@
 User-agent: *
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://t3b07-mp-massage-evt-1.maphoshirts.com/sitemap.xml
+
 Sitemap: https://mapo-guide-body.maphoshirts.com/sitemap.xml
 Sitemap: https://mapo-guide-body.maphoshirts.com/sitemap-pages.xml
